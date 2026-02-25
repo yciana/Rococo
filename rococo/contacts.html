@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Register | Rococo Sandals Shop</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fdfaf7;
+            color: #4e342e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .form-container {
+            background: white;
+            padding: 40px;
+            border: 1px solid #d7ccc8;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            border-bottom: 2px solid #a1887f;
+            display: inline-block;
+            margin-bottom: 30px;
+            padding-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #e0e0e0;
+            background-color: #fafafa;
+            font-family: 'Georgia', serif;
+            box-sizing: border-box; 
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #ffc7f3;
+            background-color: #fff;
+        }
+
+        input[type="submit"] {
+            background-color: #f182c3;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ff5596;
+        }
+
+        .hero-section {
+            margin-top: 30px;
+            border-top: 1px dashed #d7ccc8;
+            padding-top: 20px;
+        }
+
+        button {
+            background: none;
+            border: 1px solid #8d6e63;
+            color: #fd8bc4;
+            padding: 8px 20px;
+            cursor: pointer;
+            font-family: 'Georgia', serif;
+            font-size: 0.8rem;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background-color: #8d6e63;
+            color: white;
+        }
+        
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>ROCOCO SANDALS CONTACT</h1>
+        
+        <p style="font-style: italic; font-size: 0.9rem; margin-bottom: 25px;">
+            Join our ledger of enthusiasts.
+        </p>
+
+        <form method="GET">
+            <div class="form-group">
+                <input type="text" name="UsernameInput" placeholder="Enter Username" required>
+            </div>
+
+            <div class="form-group">
+                <input type="password" name="PasswordInput" placeholder="Enter Password" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" name="EmailInput" placeholder="Enter Email" required>
+            </div>
+
+            <div class="form-group">
+                <input type="number" name="ContactInput" placeholder="Contact Number">
+            </div>
+
+            <input type="submit" value="REGISTER TO THE JOURNEY">
+        </form>
+
+        <section class="hero-section">
+            <a href="index.html">
+                <button>BACK TO HOME</button>
+            </a>
+        </section>
+    </div>
+
+</body>
+</html>
